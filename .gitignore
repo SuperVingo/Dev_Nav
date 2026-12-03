@@ -355,3 +355,38 @@ MigrationBackup/
 *.ods#
 
 *.pdf
+
+# ==================================================
+# DevNav OS Build Artifacts
+# ==================================================
+
+/build/
+
+# ARM compiled artifacts
+*.o
+*.a
+*.elf
+*.axf
+*.bin
+*.map
+*.img
+*.d
+
+# Toolchain verification intermediate files
+/tests/toolchain/test.i
+/tests/toolchain/test.s
+
+# Development environment
+.vscode/
+*.swp
+*.swo
+
+# Runtime artifacts
+*.log
+*.dump
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
